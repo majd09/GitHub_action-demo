@@ -1,0 +1,11 @@
+
+name: Majd Ahmad 
+on: [push]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say Hello to Majd 
+       
+         run: echo "Hello, World!"
